@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice case T08),1,1,PASS,evidence/validation-log.txt (T01)
+T02,Missing input (synthetic blank input_b),Missing input,Missing input,PASS,evidence/validation-log.txt (T02)
+T03,Constraint violation (synthetic input_a=2),Invalid input,Invalid input,PASS,evidence/validation-log.txt (T03)
